@@ -21,6 +21,7 @@ AI_MODELS = [
     {"id": "moonshotai/Kimi-K2-Thinking", "name": "Kimi-K2", "free": False},
     {"id": "deepseek-ai/DeepSeek-V3.2", "name": "DeepSeek-V3.2", "free": False},
     {"id": "Pro/MiniMaxAI/MiniMax-M2.5", "name": "MiniMax-M2.5", "free": False},
+  {"id": "Pro/deepseek-ai/DeepSeek-R1", "name": "DeepSeek-R1", "free": False},
 ]
 
 # ============================================================
